@@ -11,6 +11,45 @@
 <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=30&pause=1200&color=DDA9AB&center=true&vCenter=true&width=520&height=50&lines=welcome+to+my+humble+abode.;i'm+Julianna+%E2%99%A1;UI%2FUX+designer+%C2%B7+front-end+tinkerer" alt="welcome to my humble abode"/>
 
 <br/>
+ 
+## ✦ a lil about me
+ 
+write two or three cozy sentences here, like how you'd introduce yourself to a new friend. what are you into, what makes you laugh, what are you like at 2am?
+ 
+<br/>
+
+<br/>
+ 
+## ✦ lately
+ 
+- 🎧 on repeat: watching us by wale & leon thomas
+- 🎬 watching: smallville (on season 8!)
+- 🌱 trying to get better at: pickleball
+- 🍙 snacking on: sand pears 
+<br/>
+
+## ✦ where i've been
+ 
+🌙 **Strategic Innovations & Data Intern**<br/>
+![UCI Office of Information Technology](https://img.shields.io/badge/UCI_Office_of_Information_Technology-Aug_2025_--_Current-9b86b3?style=flat-square&labelColor=253044)
+ 
+🌙 **UI/UX Designer**<br/>
+![Commit the Change (CTC) @ UCI](https://img.shields.io/badge/Commit_the_Change_%28CTC%29_@_UCI-Oct_2025_--_May_2026-9b86b3?style=flat-square&labelColor=253044)
+ 
+🌙 **Director of Creative & Branding**<br/>
+![Design-a-thon @ UCI](https://img.shields.io/badge/Design--a--thon_@_UCI-Oct_2025_--_May_2026-9b86b3?style=flat-square&labelColor=253044)
+ 
+🌙 **Marketing Co-Chair + Graphic Designer**<br/>
+![Women in CS (WICS) @ UCI](https://img.shields.io/badge/Women_in_CS_%28WICS%29_@_UCI-Oct_2023_--_Current-9b86b3?style=flat-square&labelColor=253044)
+ 
+🌙 **PM & IM Intern**<br/>
+![Port of Long Beach](https://img.shields.io/badge/Port_of_Long_Beach-Jun_--_Aug_2023-9b86b3?style=flat-square&labelColor=253044)
+ 
+🌙 **ICS Project Software Developer**<br/>
+![FUSION @ UCI](https://img.shields.io/badge/FUSION_@_UCI-Nov_2024_--_May_2025-9b86b3?style=flat-square&labelColor=253044)
+
+<!--
+<br/>
 
 [![home](https://img.shields.io/badge/home-dda9ab?style=for-the-badge&labelColor=dda9ab&color=dda9ab)](#)
 [![about](https://img.shields.io/badge/about-dda9ab?style=for-the-badge&labelColor=dda9ab&color=dda9ab)](#-about)
@@ -19,19 +58,20 @@
 
 <br/>
 
+
 [![let's explore](https://img.shields.io/badge/let's_explore-d4b861?style=for-the-badge&labelColor=d4b861&color=d4b861&logoColor=white)](https://your-portfolio-link.com)
 
 </div>
-
 <br/>
-
+-->
+<!--
 ## ✦ about
 
 - 🍞 currently designing and building **your current project**
 - 🍙 currently learning **a skill or tool**
 - 🎧 ask me about **UX research, usability testing, or your favorite hobby**
 - ⭐ fun fact: **something personal and cute**
-
+-->
 <!--
 <br/>
 
