@@ -22,8 +22,7 @@ What is up GitHubbers! I'm a 4th-year at UC Irvine studying Software Engineering
 - 🎧 On Repeat: Watching Us by Wale & Leon Thomas
 - 🎬 Watching: Smallville (on Season 8!)
 - 🌱 Practicing: Pickleball
-- 🍙 Snacking on: Korean sand pears 
-
+- 🤤 Snacking on: Korean sand pears 
 <br/>
 
 ## ✦ where i've been
