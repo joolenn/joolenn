@@ -14,9 +14,7 @@
  
 ## ✦ a lil bit about me
  
-What is up githubbers! I'm a 4th-year at UC Irvine studying software engineering and health informatics. i bounce between designing and coding (with a little PM and marketing on the side), and i'm happiest where creativity meets people and technology. this is my cozy corner of the internet ♡
-
-<br/>
+what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering and health informatics. i bounce between designing and coding (with a little PM and marketing on the side), and i'm happiest where creativity meets people and technology. this is my cozy corner of the internet ♡
 
 <br/>
  
@@ -49,91 +47,7 @@ What is up githubbers! I'm a 4th-year at UC Irvine studying software engineering
 🌙 **ICS Project Software Developer**<br/>
 ![FUSION @ UCI](https://img.shields.io/badge/FUSION_@_UCI-Nov_2024_--_May_2025-9b86b3?style=flat-square&labelColor=253044)
 
-<!--
 <br/>
-
-[![home](https://img.shields.io/badge/home-dda9ab?style=for-the-badge&labelColor=dda9ab&color=dda9ab)](#)
-[![about](https://img.shields.io/badge/about-dda9ab?style=for-the-badge&labelColor=dda9ab&color=dda9ab)](#-about)
-[![works](https://img.shields.io/badge/works-dda9ab?style=for-the-badge&labelColor=dda9ab&color=dda9ab)](#-works)
-[![contact](https://img.shields.io/badge/contact-dda9ab?style=for-the-badge&labelColor=dda9ab&color=dda9ab)](#-contact)
-
-<br/>
-
-
-[![let's explore](https://img.shields.io/badge/let's_explore-d4b861?style=for-the-badge&labelColor=d4b861&color=d4b861&logoColor=white)](https://your-portfolio-link.com)
-
-</div>
-<br/>
--->
-<!--
-## ✦ about
-
-- 🍞 currently designing and building **your current project**
-- 🍙 currently learning **a skill or tool**
-- 🎧 ask me about **UX research, usability testing, or your favorite hobby**
-- ⭐ fun fact: **something personal and cute**
--->
-<!--
-<br/>
-
-## ✦ tools i use
-
-<div align="center">
-
-![Figma](https://img.shields.io/badge/-Figma-dda9ab?style=flat-square&logo=figma&logoColor=white)
-![React](https://img.shields.io/badge/-React-8fb096?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-d4b861?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-dda9ab?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-8fb096?style=flat-square&logo=css3&logoColor=white)
-![Chakra UI](https://img.shields.io/badge/-Chakra_UI-d4b861?style=flat-square&logo=chakraui&logoColor=white)
-
-</div>
-
-<br/>
--->
-<!--
-## ✦ works
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="100%" valign="top">
-      <h3>🖋️ Community Counsel <sub>· nonprofit client project</sub></h3>
-      <b>Event &amp; Staff Management</b><br/>
-      <sub>Oct 2025 – May 2026 · Commit the Change (CTC) @ UCI</sub>
-      <p>
-        Designed accessible staff workflows to streamline case, event, and volunteer management.
-        <br/>
-        👉 <b>Role:</b> UI/UX design, user research, usability testing, developer collab
-      </p>
-      <a href="https://your-portfolio-link.com/community-counsel">case study →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%" valign="top">
-      <h3>🌸 project two</h3>
-      <p>a short, sweet description of what it does.</p>
-      <a href="https://github.com/YOURUSERNAME/project-two">view repo →</a>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
-
-## ✦ my stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&hide_border=true&bg_color=151b24&title_color=dda9ab&icon_color=d4b861&text_color=fcf8f7" alt="github stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&hide_border=true&bg_color=151b24&title_color=8fb096&text_color=fcf8f7" alt="top languages"/>
-
-</div>
-
-<br/>
--->
 
 ## ✦ contact
 
@@ -146,10 +60,9 @@ What is up githubbers! I'm a 4th-year at UC Irvine studying software engineering
 <br/>
 
 <details>
-<summary>🎀 click for a secret</summary>
+<summary>🎀 click for a dad joke</summary>
 <br/>
-thanks for visiting my humble abode ♡
-</details>
+what do you call a lady mosquito?? A MISSQUITO! </details>
 
 <br/>
 
