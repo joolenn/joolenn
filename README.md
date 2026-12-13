@@ -8,7 +8,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="BELLO! pixel banner with stars"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=60&pause=1200&color=DDA9AB&center=true&vCenter=true&width=800&height=50&lines=welcome+to+my+humble+abode.;i'm+Julianna+%E2%99%A1;UI%2FUX+designer+%C2%B7+front-end+tinkerer" alt="welcome to my humble repo of a home."/>
+<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=35&pause=1200&color=DDA9AB&center=true&vCenter=true&width=520&height=50&lines=welcome+to+my+humble+abode.;i'm+Julianna+%E2%99%A1;UI%2FUX+designer+%C2%B7+front-end+tinkerer" alt="welcome to my humble repo of a home."/>
 
 <br/>
  
@@ -62,8 +62,9 @@ what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering
 <details>
 <summary>🎀 click for a dad joke</summary>
 <br/>
-what do you call a lady mosquito?? A MISSQUITO! <img src="assets/laughing_emoji.gif" width="24" align="center" alt="laughing emoji"/>
+what do you call a lady mosquito?? A MISSQUITO! <img src="assets/laughing_emoji.gif" width="36" align="center" alt="laughing emoji"/>
 
+<br/>
 <br/>
 
 <img src="assets/footer.svg" width="100%" alt="pixel stars footer"/>
