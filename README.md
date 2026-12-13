@@ -14,7 +14,7 @@
  
 ## ✦ a lil bit about me
  
-what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering and health informatics. i bounce between designing and coding (with a little PM and marketing on the side), and i'm happiest where creativity meets people and technology. this is my cozy corner of the internet ♡
+What is up githubbers! I'm a 4th-year at UC Irvine studying software engineering and health informatics. i bounce between designing and coding (with a little PM and marketing on the side), and i'm happiest where creativity meets people and technology. this is my cozy corner of the internet ♡
 
 <br/>
 
@@ -22,10 +22,11 @@ what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering
  
 ## ✦ lately
  
-🎧 on repeat: watching us by wale & leon thomas
-🎬 watching: smallville (on season 8!)
-🌱 trying to get better at: pickleball
-🍙 snacking on: korean sand pears 
+- 🎧 on repeat: watching us by wale & leon thomas
+- 🎬 watching: smallville (on season 8!)
+- 🌱 trying to get better at: pickleball
+- 🍙 snacking on: korean sand pears 
+
 <br/>
 
 ## ✦ where i've been
