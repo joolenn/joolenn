@@ -32,6 +32,7 @@
 - 🎧 ask me about **UX research, usability testing, or your favorite hobby**
 - ⭐ fun fact: **something personal and cute**
 
+<!--
 <br/>
 
 ## ✦ tools i use
@@ -48,7 +49,8 @@
 </div>
 
 <br/>
-
+-->
+<!--
 ## ✦ works
 
 <div align="center">
@@ -90,6 +92,7 @@
 </div>
 
 <br/>
+-->
 
 ## ✦ contact
 
