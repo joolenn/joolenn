@@ -8,22 +8,22 @@
 
 <img src="assets/banner.svg" width="100%" alt="BELLO! pixel banner with stars"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=35&pause=1200&color=DDA9AB&center=true&vCenter=true&width=520&height=50&lines=welcome+to+my+humble+repo.;i'm+Julianna+%E2%99%A1;lines=UI%2FUX+designer;front-end+tinkerer;project+manager+in+the+making" alt="welcome to my humble abode."/>
+<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=35&pause=1200&color=DDA9AB&center=true&vCenter=true&width=520&height=50&lines=Welcome+to+my+humble+repo.;I'm+Julianna+%E2%99%A1;UI%2FUX+designer;Front-end+tinkerer;Project+Manager+in+the+making" alt="Welcome to my humble repo."/>
 
 <br/>
  
 ## ✦ a lil bit about me
  
-what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering and health informatics. i bounce between designing and coding (with a little PM and marketing on the side), and i'm happiest where creativity meets people and technology. this is my cozy corner of the internet ♡
+What is up githubbers! I'm a 4th-year at UC Irvine studying Software Engineering and Health Informatics. I bounce between designing and coding (with a little PM and marketing on the side), and I'm happiest where creativity meets people and technology. This is my cozy corner of the internet ♡
 
 <br/>
  
 ## ✦ lately
  
-- 🎧 on repeat: watching us by wale & leon thomas
-- 🎬 watching: smallville (on season 8!)
-- 🌱 trying to get better at: pickleball
-- 🍙 snacking on: korean sand pears 
+- 🎧 On repeat: Watching Us by Wale & Leon Thomas
+- 🎬 Watching: Smallville (on season 8!)
+- 🌱 Practicing: Pickleball
+- 🍙 snacking on: Korean sand pears 
 
 <br/>
 
@@ -62,7 +62,7 @@ what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering
 <details>
 <summary>🎀 click for a dad joke</summary>
 <br/>
-what do you call a lady mosquito?? A MISSQUITO! <img src="assets/laughing_emoji.gif" width="36" align="center" alt="laughing emoji"/>
+What do you call a lady mosquito?? A MISSQUITO! <img src="assets/laughing_emoji.gif" width="36" align="center" alt="laughing emoji"/>
 
 <br/>
 <br/>
