@@ -14,16 +14,15 @@
  
 ## ✦ a lil bit about me
  
-What is up githubbers! I'm a 4th-year at UC Irvine studying Software Engineering and Health Informatics. I bounce between designing and coding (with a little PM and marketing on the side), and I'm happiest where creativity meets people and technology. This is my cozy corner of the internet ♡
-
+What is up GitHubbers! I'm a 4th-year at UC Irvine studying Software Engineering and Health Informatics. I bounce between designing and coding (with a little PM and marketing on the side), and I'm happiest where creativity meets people and technology. This is my cozy corner of the internet ✌️
 <br/>
  
 ## ✦ lately
  
-- 🎧 On repeat: Watching Us by Wale & Leon Thomas
-- 🎬 Watching: Smallville (on season 8!)
+- 🎧 On Repeat: Watching Us by Wale & Leon Thomas
+- 🎬 Watching: Smallville (on Season 8!)
 - 🌱 Practicing: Pickleball
-- 🍙 snacking on: Korean sand pears 
+- 🍙 Snacking on: Korean sand pears 
 
 <br/>
 
