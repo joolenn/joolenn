@@ -8,7 +8,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="BELLO! pixel banner with stars"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=30&pause=1200&color=DDA9AB&center=true&vCenter=true&width=520&height=50&lines=welcome+to+my+humble+abode.;i'm+Julianna+%E2%99%A1;UI%2FUX+designer+%C2%B7+front-end+tinkerer" alt="welcome to my humble abode"/>
+<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=500&size=60&pause=1200&color=DDA9AB&center=true&vCenter=true&width=520&height=50&lines=welcome+to+my+humble+abode.;i'm+Julianna+%E2%99%A1;UI%2FUX+designer+%C2%B7+front-end+tinkerer" alt="welcome to my humble repo of a home."/>
 
 <br/>
  
@@ -39,7 +39,7 @@ what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering
 ![Design-a-thon @ UCI](https://img.shields.io/badge/Design--a--thon_@_UCI-Oct_2025_--_May_2026-9b86b3?style=flat-square&labelColor=253044)
  
 🌙 **Marketing Co-Chair + Graphic Designer**<br/>
-![Women in CS (WICS) @ UCI](https://img.shields.io/badge/Women_in_CS_%28WICS%29_@_UCI-Oct_2023_--_Current-9b86b3?style=flat-square&labelColor=253044)
+![Women in Information and Computer Sciences (WICS) @ UCI](https://img.shields.io/badge/Women_in_CS_%28WICS%29_@_UCI-Oct_2023_--_Current-9b86b3?style=flat-square&labelColor=253044)
  
 🌙 **PM & IM Intern**<br/>
 ![Port of Long Beach](https://img.shields.io/badge/Port_of_Long_Beach-Jun_--_Aug_2023-9b86b3?style=flat-square&labelColor=253044)
@@ -62,7 +62,7 @@ what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering
 <details>
 <summary>🎀 click for a dad joke</summary>
 <br/>
-what do you call a lady mosquito?? A MISSQUITO! </details>
+what do you call a lady mosquito?? A MISSQUITO! <img src="assets/laughing_emoji.gif" width="24" align="center" alt="laughing emoji"/>
 
 <br/>
 
