@@ -12,20 +12,20 @@
 
 <br/>
  
-## ✦ a lil about me
+## ✦ a lil bit about me
  
-write two or three cozy sentences here, like how you'd introduce yourself to a new friend. what are you into, what makes you laugh, what are you like at 2am?
- 
+what is up githubbers! i'm a 4th-year at UC Irvine studying software engineering and health informatics. i bounce between designing and coding (with a little PM and marketing on the side), and i'm happiest where creativity meets people and technology. this is my cozy corner of the internet ♡
+
 <br/>
 
 <br/>
  
 ## ✦ lately
  
-- 🎧 on repeat: watching us by wale & leon thomas
-- 🎬 watching: smallville (on season 8!)
-- 🌱 trying to get better at: pickleball
-- 🍙 snacking on: sand pears 
+🎧 on repeat: watching us by wale & leon thomas
+🎬 watching: smallville (on season 8!)
+🌱 trying to get better at: pickleball
+🍙 snacking on: korean sand pears 
 <br/>
 
 ## ✦ where i've been
@@ -33,7 +33,7 @@ write two or three cozy sentences here, like how you'd introduce yourself to a n
 🌙 **Strategic Innovations & Data Intern**<br/>
 ![UCI Office of Information Technology](https://img.shields.io/badge/UCI_Office_of_Information_Technology-Aug_2025_--_Current-9b86b3?style=flat-square&labelColor=253044)
  
-🌙 **UI/UX Designer**<br/>
+🌙 **UI/UX Product Designer**<br/>
 ![Commit the Change (CTC) @ UCI](https://img.shields.io/badge/Commit_the_Change_%28CTC%29_@_UCI-Oct_2025_--_May_2026-9b86b3?style=flat-square&labelColor=253044)
  
 🌙 **Director of Creative & Branding**<br/>
@@ -138,9 +138,9 @@ write two or three cozy sentences here, like how you'd introduce yourself to a n
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/portfolio-visit_my_site-dda9ab?style=for-the-badge&logo=safari&logoColor=white)](https://your-portfolio-link.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-connect-8fb096?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourname)
-[![Email](https://img.shields.io/badge/email-say_hi-d4b861?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+[![Portfolio](https://img.shields.io/badge/portfolio-visit_my_site-dda9ab?style=for-the-badge&logo=safari&logoColor=white)](https://julnacportfolio.framer.website/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-connect-8fb096?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/julianna-nacorda)
+[![Email](https://img.shields.io/badge/email-say_hi-d4b861?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jmrnacorda@gmail.com)
 
 <br/>
 
